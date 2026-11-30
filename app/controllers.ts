@@ -16,6 +16,7 @@ const KEYS: Record<string, Command> = {
   arrowdown: { kind: "move", direction: "down" },
   arrowleft: { kind: "move", direction: "left" },
   arrowright: { kind: "move", direction: "right" },
+  z: { kind: "undo" },
   w: { kind: "move", direction: "up" },
   s: { kind: "move", direction: "down" },
   a: { kind: "move", direction: "left" },
